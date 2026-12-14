@@ -20,7 +20,7 @@ A responsive weather forecast application built with React, JavaScript, and CSS.
 ## Run locally
 
 1. Install [Node.js](https://nodejs.org/).
-2. Extract this project ZIP and open the `weather-forecast` folder in VS Code.
+2. Extract this project ZIP and open the `Weather-Forecast` folder in VS Code.
 3. Open a terminal in that folder and run:
 
    ```bash
